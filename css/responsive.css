@@ -1,0 +1,728 @@
+                                @media (max-width: 1024px) {
+                                    header .toggle {
+                                        display: flex;
+                                    }
+                                    [nav].active {
+                                        opacity: 1;
+                                        visibility: visible;
+                                    }
+                                    [nav] {
+                                        position: fixed;
+                                        left: 0;
+                                        right: 0;
+                                        bottom: 0;
+                                        top: 0;
+                                        display: flex;
+                                        align-content: space-between;
+                                        flex-flow: column;
+                                        width: auto;
+                                        background: #fff;
+                                        margin: 0;
+                                        padding: 2rem 5rem;
+                                        border-top: 0.2rem solid #eee;
+                                        visibility: hidden;
+                                        opacity: 0;
+                                        overflow: auto;
+                                        z-index: 3;
+                                    }
+                                    header [nav] ul {
+                                        width: 100%;
+                                        flex-flow: wrap;
+                                        margin: auto 0;
+                                    }
+                                    header [nav] ul li {
+                                        width: 100%;
+                                        padding: 10px 0;
+                                        text-align: center;
+                                    }
+                                    header [nav] ul li a {
+                                        color: #000;
+                                    }
+                                    header [nav] ul li a:before {
+                                        left: auto;
+                                    }
+                                    header [nav] ul li>.active:before {
+                                        left: auto;
+                                    }
+                                    header #cta li {
+                                        justify-content: center;
+                                    }
+                                    header [nav] ul li>.active:before {
+                                        left: auto;
+                                    }
+                                    header .topNav .colR {
+                                        width: 30%;
+                                    }
+                                    header .topNav .colL {
+                                        width: 70%;
+                                    }
+                                    header [nav] #cta {
+                                        margin: auto;
+                                    }
+                                    header .nav-item .dropdown-menu {
+                                        transition: unset !important;
+                                    }
+                                    #banner .contain .flex>.col2 .inner .image {
+                                        width: 73%;
+                                        margin-left: 138px;
+                                        margin-bottom: -151px;
+                                        margin-top: -57px;
+                                    }
+                                    .get-quote {
+                                        margin-top: 50px;
+                                    }
+                                    #banner .get-quote .inner button {
+                                        padding: 10px 39px;
+                                    }
+                                    .about-sec .inner-box1 {
+                                        padding: 9px;
+                                        right: 0;
+                                    }
+                                    .about-sec .inner-box2 {
+                                        padding: 9px;
+                                    }
+                                    .features .contain .flex .col .inner {
+                                        padding: 6px;
+                                    }
+                                    .move .contain .flex .col1 {
+                                        align-self: flex-start;
+                                    }
+                                    .move .contain .inside .inner .image {
+                                        padding-bottom: 145%;
+                                    }
+                                    .sec-removels .contain .owl-carousel .owl-nav button {
+                                        width: 50px;
+                                        height: 50px;
+                                        position: absolute;
+                                        /* align-items: center; */
+                                        top: 100%;
+                                        /* left: 366px; */
+                                        right: 212px;
+                                    }
+                                    .sec-removels .contain .owl-carousel .owl-nav .owl-prev {
+                                        left: 440px;
+                                    }
+                                    .sec-removels .contain .owl-carousel .owl-nav .owl-next {
+                                        right: 440px;
+                                    }
+                                    .branches .contain .flex .col {
+                                        width: 100%;
+                                    }
+                                    .testimonials .contain .lower .icon {
+                                        width: 45px;
+                                        margin-left: 10px;
+                                    }
+                                    body .sec-heading h2 {
+                                        font-size: 32px;
+                                    }
+                                    body .counting .flex .col2 .inner {
+                                        width: 95%;
+                                    }
+                                    .cta-counter .cta-cntnt {
+                                        width: 56%;
+                                    }
+                                    .sec-faq .flex .col2 {
+                                        display: none;
+                                    }
+                                    .sec-faq .flex .col1 {
+                                        width: 100%;
+                                        padding: 62px;
+                                        padding-top: 20px;
+                                    }
+                                    .sec-contact .contain .col .inner {
+                                        padding: 33px 20px;
+                                    }
+                                    .pricing-sec .contain .plan_title {
+                                        font-size: 28px;
+                                    }
+                                    .sec-removels .contain .cntnt {
+                                        width: 67%;
+                                    }
+                                    footer .contain>.flexRow {
+                                        display: block;
+                                    }
+                                    footer .contain>.flexRow {
+                                        display: inline-table;
+                                    }
+                                    footer .contain>.flexRow>.col {
+                                        width: calc(100%/2);
+                                        display: inline-block;
+                                    }
+                                    .sec-belonging .flex .col {
+                                        align-self: center;
+                                    }
+                                    .sec-space .flex .col {
+                                        align-self: center;
+                                        padding-right: 0;
+                                    }
+                                    .sec-space .contain .flex .col2 {
+                                        padding-right: 0;
+                                    }
+                                    .sec-storage .flex .col {
+                                        align-self: center;
+                                    }
+                                    .pay-sec .flex .col2 {
+                                        padding: 0 22px;
+                                    }
+                                    .pay-sec .flex .col1 {
+                                        padding: 0 22px;
+                                    }
+                                }
+                                
+                                @media (max-width: 991px) {
+                                    .topNav {
+                                        display: none;
+                                    }
+                                    body #banner {
+                                        min-height: 464px;
+                                    }
+                                    #banner h1 {
+                                        font-size: 32px;
+                                    }
+                                    #banner .contain .flex>.col2 .inner .image {
+                                        width: 89%;
+                                        margin-left: 25px;
+                                        margin-bottom: -69px;
+                                        margin-top: -57px;
+                                    }
+                                    .get-quote {
+                                        display: none;
+                                    }
+                                    .contain .sec-heading h2 {
+                                        font-size: 28px;
+                                    }
+                                    .shippment .contain .flex {
+                                        flex-direction: column-reverse;
+                                    }
+                                    .shippment .contain .flex .col {
+                                        width: 100%;
+                                        margin-top: 15px;
+                                    }
+                                    .shippment .contain .flex .col1 .image {
+                                        padding-bottom: 55%;
+                                    }
+                                    .shippment .contain .flex .col1 .image img {
+                                        object-position: top;
+                                    }
+                                    body .dizme_tm_services .up-cntnt {
+                                        width: 67%;
+                                    }
+                                    body .dizme_tm_services .service_list ul li {
+                                        width: 100%;
+                                    }
+                                    body .dizme_tm_services .service_list ul li:nth-child(3) {
+                                        margin-bottom: 25px;
+                                    }
+                                    .about-sec .contain .flex>.col {
+                                        width: 100%;
+                                    }
+                                    .about-sec .contain .flex>.col2 .inner {
+                                        padding-left: 0px;
+                                    }
+                                    .about-sec .contain .flex>.col2 .inner .image {
+                                        margin-top: 30px;
+                                        padding-bottom: 70%;
+                                    }
+                                    .about-sec .inner-box2 {
+                                        left: 0;
+                                    }
+                                    .features .contain .flex .col {
+                                        width: calc(100%/2);
+                                    }
+                                    .features .contain .flex .col .inner {
+                                        padding: 6px 35px;
+                                    }
+                                    .move .contain .inside .inner .image {
+                                        padding-bottom: 40%;
+                                    }
+                                    .move .contain .flex .col2 {
+                                        width: 100%;
+                                    }
+                                    .move .contain .flex {
+                                        flex-direction: column-reverse;
+                                    }
+                                    .move .contain .flex .col1 {
+                                        width: 100%;
+                                        margin-bottom: 40px;
+                                    }
+                                    .sec-removels .contain .owl-carousel .owl-nav .owl-next {
+                                        right: 400px;
+                                    }
+                                    .sec-removels .contain .owl-carousel .owl-nav .owl-prev {
+                                        left: 400px;
+                                    }
+                                    .sec-removels .contain .owl-carousel .owl-nav>button .fa-solid {
+                                        font-size: 32px;
+                                    }
+                                    .about-us .contain .flex {
+                                        flex-direction: column-reverse;
+                                    }
+                                    .about-us .contain .flex .col {
+                                        width: 100%;
+                                    }
+                                    .about-us .contain .flex .col2 {
+                                        margin-bottom: 30px;
+                                        padding-right: 0;
+                                    }
+                                    .about-us .contain .flex .col .image {
+                                        padding-bottom: 55%;
+                                    }
+                                    .cta-counter .cta-cntnt {
+                                        width: 79%;
+                                    }
+                                    .box .contain .box-inner .flex .col {
+                                        width: calc(100%/2);
+                                    }
+                                    .box .contain .box-inner .flex .col .inner {
+                                        padding-bottom: 26px;
+                                        justify-content: center;
+                                        border: none;
+                                    }
+                                    .sec-branches h3 {
+                                        font-size: 20px;
+                                    }
+                                    .get-in-touch .col2 {
+                                        padding: 0 43px;
+                                    }
+                                    .sec-blog .flex .col {
+                                        width: calc(100%/2);
+                                    }
+                                    .sec-career .flex .col {
+                                        width: 100%;
+                                    }
+                                    .sec-career .contain .flex:nth-child(odd)>.col1 {
+                                        padding-left: 0px;
+                                        margin-bottom: 30px;
+                                    }
+                                    .sec-career .contain .col2 .image {
+                                        padding-bottom: 50%;
+                                    }
+                                    .careers-parallax .flex .col {
+                                        width: calc(100%/2);
+                                    }
+                                    .careers-parallax .flex .col>.inner {
+                                        padding: 1rem 2rem;
+                                    }
+                                    .pricing-sec .flex .col {
+                                        width: 100%;
+                                    }
+                                    body #career .flex .col {
+                                        margin-top: 40px;
+                                    }
+                                    .sec-belonging .flex .col {
+                                        width: 100%;
+                                    }
+                                    .sec-space .flex .col {
+                                        width: 100%;
+                                    }
+                                    .sec-storage .flex .col {
+                                        width: 100%;
+                                    }
+                                    .sec-storage .contain .flex .col .image {
+                                        margin-bottom: 30px;
+                                        padding-bottom: 50%;
+                                    }
+                                    .sec-storage .contain .flex .col2 {
+                                        padding-left: 0px;
+                                    }
+                                    .sec-space .contain .flex .col .image {
+                                        margin-bottom: 30px;
+                                        padding-bottom: 50%;
+                                    }
+                                    .sec-belonging .contain .flex .col2 {
+                                        padding-left: 0px;
+                                    }
+                                    .sec-belonging .contain .flex .col .image {
+                                        margin-bottom: 30px;
+                                        padding-bottom: 50%;
+                                    }
+                                    .pay-sec #payment-form {
+                                        display: block;
+                                    }
+                                    .pay-sec .flex .col2 {
+                                        width: 100%;
+                                    }
+                                    .pay-sec .flex .col1 {
+                                        width: 77%;
+                                        margin: 0 auto;
+                                        margin-top: 61px;
+                                    }
+                                }
+                                
+                                @media( max-width: 768px) {
+                                    #banner .contain .flex>.col2 .inner .image {
+                                        width: 94%;
+                                    }
+                                    .sec-removels .contain .owl-carousel .owl-nav .owl-prev {
+                                        left: 365px;
+                                    }
+                                    .sec-removels .contain .owl-carousel .owl-nav .owl-next {
+                                        right: 365px;
+                                    }
+                                    .about-bottom .contain .flex .col {
+                                        width: calc(100%/2);
+                                    }
+                                    .about-bottom .contain .flex .col:nth-child(3) {
+                                        display: none;
+                                    }
+                                    .proceding .flex .col {
+                                        padding: 10px;
+                                    }
+                                    .sec-contact .flex .col {
+                                        width: 100%;
+                                    }
+                                }
+                                
+                                @media( max-width: 512px) {
+                                    #banner .contain .flex .col {
+                                        width: 100%;
+                                    }
+                                    #banner .flex .col2 {
+                                        display: none;
+                                    }
+                                    .shippment .contain .sec-heading {
+                                        width: 100%;
+                                    }
+                                    .shippment .contain .flex .col {
+                                        width: 100%;
+                                        margin-top: 0px;
+                                        margin-bottom: 20px;
+                                    }
+                                    .shippment .contain .flex .col {
+                                        padding-left: 0;
+                                    }
+                                    body section {
+                                        padding: 6rem 0;
+                                    }
+                                    body .dizme_tm_services .up-cntnt {
+                                        width: 100%;
+                                    }
+                                    .sec-removels .contain .owl-carousel .owl-nav .owl-prev {
+                                        left: 212px;
+                                    }
+                                    .sec-removels .contain .owl-carousel .owl-nav .owl-next {
+                                        right: 188px;
+                                    }
+                                    body .dizme_tm_services .service_list .title {
+                                        margin-bottom: 10px;
+                                        margin-top: 89px;
+                                    }
+                                    body .dizme_tm_services .service_list .icon {
+                                        left: 0px;
+                                        top: 0px;
+                                    }
+                                    body .dizme_tm_services .service_list ul li .list_inner {
+                                        padding: 20px;
+                                    }
+                                    .about-sec .contain .inner-box1 {
+                                        display: none;
+                                    }
+                                    .about-sec .contain .inner-box2 {
+                                        display: none;
+                                    }
+                                    .features .contain .flex .col {
+                                        width: 100%;
+                                    }
+                                    .features .contain .flex .col .inner {
+                                        padding: 0px 10px;
+                                        border-bottom: 1px solid #dddddd85;
+                                        padding-bottom: 37px;
+                                    }
+                                    .features .contain .flex .col:nth-last-child(1) .inner {
+                                        border: none;
+                                    }
+                                    .features .contain .flex .col .inner:after {
+                                        display: none;
+                                    }
+                                    .move .contain .inside .inner .image {
+                                        padding-bottom: 100%;
+                                    }
+                                    .sec-removels .contain .cntnt {
+                                        width: 100%;
+                                    }
+                                    .branches .contain .flex .col .inner {
+                                        display: block;
+                                        padding: 23px;
+                                    }
+                                    .branches .contain .flex .col:nth-child(2) .inner {
+                                        margin-right: 0px;
+                                    }
+                                    .branches .contain .flex .col .inner .image {
+                                        width: 83px;
+                                        margin-right: 20px;
+                                        margin-bottom: 21px;
+                                    }
+                                    .testimonials .contain .item {
+                                        padding-top: 17px;
+                                    }
+                                    .testimonials .contain .sec-heading {
+                                        width: 100%;
+                                    }
+                                    .testimonials .owl-carousel .owl-dots>button {
+                                        width: 15px;
+                                        height: 15px;
+                                        background-color: #FCC400;
+                                        margin-right: 5px;
+                                        border-radius: 75%;
+                                        text-align: center;
+                                        padding-bottom: 15px;
+                                        -webkit-border-radius: 75%;
+                                        -moz-border-radius: 75%;
+                                        -ms-border-radius: 75%;
+                                        -o-border-radius: 75%;
+                                        z-index: 99;
+                                    }
+                                    .testimonials .owl-carousel .owl-dots>button.active {
+                                        background-color: #002d6b;
+                                    }
+                                    footer .contain>.flexRow>.col {
+                                        width: 100%;
+                                        padding-bottom: 20px;
+                                    }
+                                    .box .contain .box-inner .flex .col {
+                                        width: 100%;
+                                    }
+                                    .box .contain .box-inner .flex .col .inner {
+                                        padding-bottom: 26px;
+                                        justify-content: flex-start;
+                                    }
+                                    .box .contain .box-inner .flex .col .inner .image {
+                                        margin-right: 5rem;
+                                    }
+                                    .cta-counter .contain .flex .col {
+                                        width: 100%;
+                                    }
+                                    .col .cta-btn {
+                                        text-align: left;
+                                        margin-top: 18px;
+                                    }
+                                    body .mt-5 {
+                                        padding-bottom: 25rem;
+                                    }
+                                    body .counting .flex .col1 {
+                                        display: none;
+                                    }
+                                    body .counting .flex .col-lg-7 {
+                                        width: 100%;
+                                    }
+                                    .counting .contain .flex .col1 {
+                                        display: none;
+                                    }
+                                    .about-bottom .contain .flex .col {
+                                        width: 100%;
+                                    }
+                                    .about-bottom .contain .flex .col:nth-child(2) {
+                                        display: none;
+                                    }
+                                    body h2 {
+                                        font-size: 28px;
+                                    }
+                                    body #career .flex .col {
+                                        margin-top: 26px;
+                                    }
+                                    .proceding .flex .col {
+                                        width: 100%;
+                                    }
+                                    .pricing-sec .flex .col {
+                                        padding-left: 0;
+                                        padding-right: 0;
+                                    }
+                                    .sec-faq .flex .col1 {
+                                        width: 100%;
+                                        padding: 0px;
+                                        padding-top: 20px;
+                                        padding-bottom: 40px;
+                                    }
+                                    .sec-branches .flex .col {
+                                        padding: 0;
+                                    }
+                                    .sec-branches .flex .col .inner {
+                                        display: block;
+                                    }
+                                    .sec-branches .flex .col .col-heading {
+                                        width: 100%;
+                                    }
+                                    .sec-branches .flex .col .col-cntnt {
+                                        width: 100%;
+                                        padding-right: 0px;
+                                    }
+                                    .sec-branches .flex .col .inner .mapouter {
+                                        width: 100%;
+                                    }
+                                    .sec-contact .flex .col {
+                                        padding: 10px 0;
+                                    }
+                                    .get-in-touch .col2 {
+                                        padding: 0 0px;
+                                    }
+                                    .careers-parallax .flex .col {
+                                        width: 100%;
+                                    }
+                                    body .careers-parallax {
+                                        padding-bottom: 2rem;
+                                    }
+                                    .requirement .contain .colr {
+                                        width: 100%;
+                                    }
+                                    .apply-content .contain .form-heading h1 {
+                                        font-size: 24px;
+                                        margin-bottom: 30px;
+                                    }
+                                    .apply-content .contain .flex .col2 .inside {
+                                        padding: 50px 0px;
+                                    }
+                                    .apply-content .contain form h2 {
+                                        font-size: 19px;
+                                        padding-top: 10px;
+                                        padding-left: 13px;
+                                    }
+                                    .apply-content .contain .flex .col2 .half {
+                                        display: block;
+                                        padding-bottom: 0px;
+                                    }
+                                    .apply-content .contain .flex .col2 .half .inner {
+                                        padding: 10px 16px;
+                                        width: 100%;
+                                    }
+                                    .apply-content .contain .flex .col2 p {
+                                        margin: 10px 16px;
+                                        margin-bottom: 20px;
+                                    }
+                                    .sec-blog .flex .col {
+                                        width: 100%;
+                                        padding-left: 0;
+                                        padding-right: 0;
+                                    }
+                                    .calculator .contain .flex .col2 {
+                                        width: 100%;
+                                    }
+                                    .final-price .contain .inside {
+                                        width: 100%;
+                                    }
+                                    .db-qoute-pricing .contain .col-7 {
+                                        width: 100%;
+                                    }
+                                    .db-qoute-pricing .contain .col-5 {
+                                        width: 47.666667%;
+                                        margin-top: 18px;
+                                    }
+                                    .contain .db-qoute-additional-pricing {
+                                        padding: 23px 8px;
+                                    }
+                                    .calculator .box {
+                                        padding: 16px;
+                                    }
+                                    .calculator .contain .flex .col2 .half .inner:nth-child(1) {
+                                        padding-right: 16px;
+                                    }
+                                    .calculator .contain .flex .col2 .half .inner:nth-child(2) {
+                                        padding-left: 16px;
+                                    }
+                                    .pay-sec .flex .col1 {
+                                        width: 100%;
+                                    }
+                                    .pay-sec .contain .flex .col2 .half .inner {
+                                        width: 100%;
+                                        padding-bottom: 20px;
+                                    }
+                                    .pay-sec .contain .flex .col2 .half .inner:nth-child(1) {
+                                        padding-right: 0px;
+                                    }
+                                    .pay-sec .contain .flex .col2 .half {
+                                        display: block;
+                                        padding-bottom: 0px;
+                                    }
+                                    .pay-sec .contain .flex .col2 .half .inner:nth-child(2) {
+                                        padding-left: 0px;
+                                    }
+                                    .mini-banner .contain .cntnt {
+                                        margin: -15px auto;
+                                    }
+                                    .sub-header .contain .cntnt {
+                                        margin: -18px auto;
+                                    }
+                                    #policies .contain .outer {
+                                        padding: 35px 16px;
+                                    }
+                                    .calculator .contain .flex .col2 .inner {
+                                        padding: 9px 16px;
+                                    }
+                                    .international .contain .full {
+                                        margin-top: 0px;
+                                    }
+                                    .final-price .db-qoute-pricing .col-7 {
+                                        width: 100%;
+                                    }
+                                    .final-price .db-qoute-pricing .col-5 {
+                                        width: 48%;
+                                        margin-top: 17px;
+                                    }
+                                    body .mini-banner {
+                                        height: 160px;
+                                    }
+                                    body .sub-header {
+                                        height: 160px;
+                                    }
+                                }
+                                
+                                @media (max-width: 393px) {
+                                    body #banner {
+                                        min-height: 410px;
+                                    }
+                                    #banner h1 {
+                                        font-size: 28px;
+                                    }
+                                    #banner #cta ul li {
+                                        padding-bottom: 10px;
+                                    }
+                                    .contain .sec-heading h2 {
+                                        font-size: 24px;
+                                    }
+                                    .about-sec #cta ul li {
+                                        padding-bottom: 10px;
+                                    }
+                                    .shippment #cta ul li {
+                                        padding-bottom: 10px;
+                                    }
+                                    .shippment .contain .flex #cta li:nth-child(2) {
+                                        margin-left: 0px;
+                                    }
+                                    body section {
+                                        padding: 4rem 0;
+                                    }
+                                    .about-us .contain .flex .col2 .cntnt-bottom .left-bullets {
+                                        display: block;
+                                    }
+                                    .about-us .contain .flex .col2 .cntnt-bottom li {
+                                        width: 87%;
+                                    }
+                                    .box .box-inner {
+                                        margin-top: -106px;
+                                    }
+                                    .cta-counter .cta-cntnt {
+                                        width: 91%;
+                                    }
+                                    .box .head h1 {
+                                        font-size: 34px;
+                                    }
+                                    .mini-banner .contain .cntnt {
+                                        margin: 5px auto;
+                                    }
+                                    .sub-header .contain .cntnt {
+                                        margin: 0px auto;
+                                    }
+                                    body h2 {
+                                        font-size: 22px;
+                                    }
+                                }
+                                
+                                @media (max-width: 375px) {
+                                    body .mini-banner {
+                                        height: 160px;
+                                    }
+                                    body .sub-header {
+                                        height: 160px;
+                                    }
+                                }
+                                
+                                @media (max-width: 360px) {}
